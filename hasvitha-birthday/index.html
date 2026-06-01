@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 1st Birthday Hasvitha</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#ffdbe8,#ffeef5,#fff6dc);
+min-height:100vh;
+overflow-x:hidden;
+}
+
+/* background balloons */
+.balloon{
+position:fixed;
+font-size:70px;
+animation:float 8s linear infinite;
+z-index:1;
+opacity:.9;
+}
+
+.b1{left:5%; top:100%;}
+.b2{left:18%; top:100%; animation-delay:2s;}
+.b3{right:10%; top:100%; animation-delay:4s;}
+.b4{right:22%; top:100%; animation-delay:6s;}
+
+@keyframes float{
+0%{transform:translateY(100vh);}
+100%{transform:translateY(-120vh);}
+}
+
+/* page */
+.container{
+max-width:1400px;
+margin:auto;
+padding:40px 20px;
+position:relative;
+z-index:2;
+}
+
+.header{
+text-align:center;
+margin-bottom:40px;
+}
+
+.header h1{
+font-size:68px;
+color:#ff14c4;
+font-weight:800;
+text-shadow:0 4px 15px rgba(255,255,255,.8);
+}
+
+.header h2{
+font-size:54px;
+color:#1892c2;
+font-family:cursive;
+margin-top:8px;
+}
+
+/* main */
+.content{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:50px;
+flex-wrap:wrap;
+}
+
+/* photo */
+.photo-frame{
+width:380px;
+height:380px;
+padding:8px;
+border-radius:50%;
+background:linear-gradient(135deg,#ffd700,#ff69b4,#ffd700);
+box-shadow:0 0 30px rgba(182, 255, 228, 0.5);
+}
+
+.photo-frame img{
+width:100%;
+height:100%;
+border-radius:50%;
+object-fit:cover;
+object-position:center top;
+border:6px solid rgb(255, 255, 255);
+}
+
+/* right panel */
+.right{
+width:650px;
+}
+
+.info-box{
+background:linear-gradient(135deg,#fff0f7,#ffe4ef);
+padding:22px 28px;
+border-radius:24px;
+font-size:28px;
+margin-bottom:20px;
+box-shadow:0 8px 22px rgba(255,105,180,.12);
+border:2px solid rgba(255,255,255,.75);
+}
+
+.message-box{
+background:linear-gradient(145deg,#eadbe5,#f9c9e3);
+padding:42px;
+border-radius:30px;
+font-size:26px;
+line-height:2;
+color:#5b4752;
+box-shadow:0 14px 30px rgba(255,105,180,.14);
+border:2px solid hsl(180, 5%, 96%);
+margin-top:12px;
+}
+/* button */
+.music-btn{
+margin-top:22px;
+padding:16px 34px;
+font-size:24px;
+border:none;
+border-radius:40px;
+background:linear-gradient(90deg,#ff1493,#ff5ca8);
+color:white;
+cursor:pointer;
+box-shadow:0 10px 25px rgba(255,20,147,.25);
+}
+
+/* mobile */
+@media(max-width:768px){
+
+.header h1{
+font-size:38px;
+}
+
+.header h2{
+font-size:34px;
+}
+
+.photo-frame{
+width:250px;
+height:250px;
+}
+
+.info-box{
+font-size:18px;
+padding:16px;
+}
+
+.message-box{
+font-size:18px;
+padding:20px;
+}
+
+.music-btn{
+font-size:18px;
+width:100%;
+}
+
+.right{
+width:100%;
+}
+}
+</style>
+</head>
+<body>
+
+<div class="balloon b1">🎈</div>
+<div class="balloon b2">🎈</div>
+<div class="balloon b3">🎈</div>
+<div class="balloon b4">🎈</div>
+<div class="balloon b5">🎈</div>
+<div class="balloon b6">🎈</div>
+<div class="balloon b7">🎈</div>
+<div class="balloon b8">🎈</div>
+<div class="balloon b9">🎈</div>
+<div class="balloon b10">🎈</div>
+
+<div class="container">
+
+<div class="header">
+<h1>🎂 Happy 1st Birthday 🎂</h1>
+<h2>Hasvitha 👑</h2>
+</div>
+
+<div class="content">
+
+<div class="left">
+<div class="photo-frame">
+<img src="hasvitha.jpeg" alt="Hasvitha">
+</div>
+</div>
+
+<div class="right">
+
+<div class="info-box">
+📅 <b>Date of Birth:</b> 26.06.2025
+</div>
+
+<div class="info-box">
+🎉 <b>Age:</b> 1 Year 💖
+</div>
+
+<div class="message-box">
+Happy 1st Birthday to our little princess Hasvitha 🎉
+<br>
+May your life always be filled with happiness,
+laughter, love and endless blessings ✨
+<br>
+Keep smiling and shining like a little star 🌸
+</div>
+
+<button class="music-btn" onclick="playMusic()">
+🎵 Play Birthday Music
+</button>
+
+<audio id="music">
+<source src="birthday.mp3" type="audio/mpeg">
+</audio>
+
+</div>
+</div>
+</div>
+
+<script>
+function playMusic(){
+document.getElementById("music").play();
+}
+</script>
+
+</body>
+</html>
